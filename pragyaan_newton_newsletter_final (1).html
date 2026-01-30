@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pragyaan Newsletter - Isaac Newton: The Untold Stories</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E4BA;
+            --navy: #1a1a2e;
+            --navy-light: #16213e;
+            --cream: #FDF8F3;
+            --crimson: #8B0000;
+            --accent-blue: #4a6fa5;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.7;
+            color: #2c2c2c;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto 30px;
+            background: white;
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.4);
+            border-radius: 4px;
+        }
+        
+        /* ========== COVER PAGE ========== */
+        .cover-page {
+            background: var(--navy);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .cover-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 20% 80%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(74, 111, 165, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, rgba(139, 0, 0, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        /* Stars */
+        .stars {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .star {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.6;
+            animation: twinkle 2s infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+        
+        .cover-masthead {
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--gold) 0%, #B8860B 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--navy);
+            font-family: 'Playfair Display', serif;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+        
+        .masthead-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--gold);
+        }
+        
+        .masthead-tagline {
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: rgba(255,255,255,0.7);
+            text-transform: uppercase;
+        }
+        
+        .issue-badge {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 8px 20px;
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 1px;
+            border-radius: 3px;
+        }
+        
+        .cover-hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-eyebrow {
+            font-size: 14px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 15px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+        
+        .hero-subtitle {
+            font-family: 'Crimson Text', serif;
+            font-size: 26px;
+            font-style: italic;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 40px;
+        }
+        
+        .hero-illustration {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 20px 0;
+        }
+        
+        .apple-svg {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 10px 30px rgba(0,0,0,0.4));
+        }
+        
+        .hero-hook {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            padding: 25px 35px;
+            border-radius: 10px;
+            max-width: 500px;
+        }
+        
+        .hero-hook p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .hero-hook strong {
+            color: var(--gold);
+        }
+        
+        .cover-bottom {
+            padding: 25px 30px;
+            background: linear-gradient(to top, rgba(0,0,0,0.3), transparent);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .toc-mini {
+            font-size: 13px;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .toc-mini span {
+            display: inline-block;
+            margin-right: 20px;
+            padding-left: 15px;
+            border-left: 2px solid var(--gold);
+        }
+        
+        .academy-brand {
+            text-align: right;
+        }
+        
+        .academy-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+        
+        .academy-desc {
+            font-size: 11px;
+            color: rgba(255,255,255,0.6);
+        }
+        
+        /* ========== CONTENT PAGES ========== */
+        .content-page {
+            padding: 20mm 18mm;
+            background: var(--cream);
+            position: relative;
+        }
+        
+        .content-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 50%, var(--navy) 100%);
+        }
+        
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--navy);
+        }
+        
+        .page-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .header-logo {
+            width: 30px;
+            height: 30px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 14px;
+            color: var(--navy);
+        }
+        
+        .header-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--navy);
+            letter-spacing: 2px;
+        }
+        
+        .page-number {
+            background: var(--navy);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+        }
+        
+        /* Section Titles */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--navy);
+            margin-bottom: 20px;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .section-title::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            bottom: 5px;
+            width: 5px;
+            background: linear-gradient(to bottom, var(--gold), var(--crimson));
+            border-radius: 3px;
+        }
+        
+        .section-title .emoji {
+            margin-right: 10px;
+        }
+        
+        /* Story Cards */
+        .story-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            border-left: 5px solid var(--gold);
+            position: relative;
+        }
+        
+        .story-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: var(--navy);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        
+        .story-card p {
+            font-family: 'Crimson Text', serif;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+        
+        /* FIXED Fun Fact Box - No overlapping icon */
+        .fun-fact {
+            background: linear-gradient(135deg, #FFF8E1 0%, #FFECB3 100%);
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin: 20px 0;
+            border: 2px solid var(--gold);
+            position: relative;
+        }
+        
+        .fun-fact-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .fun-fact-icon {
+            font-size: 24px;
+        }
+        
+        .fun-fact-label {
+            font-weight: 700;
+            color: #B8860B;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .fun-fact p {
+            font-size: 15px;
+            color: #5D4E37;
+            line-height: 1.7;
+        }
+        
+        /* Highlight Box */
+        .highlight-box {
+            background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy) 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .highlight-box::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 200%;
+            background: radial-gradient(ellipse, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .highlight-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: var(--gold);
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .highlight-box p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.9);
+            position: relative;
+            z-index: 1;
+            margin-bottom: 12px;
+        }
+        
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+            margin: 20px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, var(--gold), var(--accent-blue), var(--crimson));
+            border-radius: 2px;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 70px;
+            margin-bottom: 25px;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: 15px;
+            top: 5px;
+            width: 24px;
+            height: 24px;
+            background: white;
+            border: 4px solid var(--gold);
+            border-radius: 50%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+        
+        .timeline-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--crimson);
+            margin-bottom: 5px;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+        
+        .timeline-content h4 {
+            font-size: 16px;
+            color: var(--navy);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        
+        .timeline-content p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        /* Quote Box */
+        .quote-box {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 25px 0;
+            text-align: center;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .quote-box::before,
+        .quote-box::after {
+            content: '"';
+            font-family: 'Playfair Display', serif;
+            font-size: 80px;
+            color: var(--gold);
+            opacity: 0.3;
+            position: absolute;
+            line-height: 1;
+        }
+        
+        .quote-box::before {
+            top: 10px;
+            left: 20px;
+        }
+        
+        .quote-box::after {
+            content: '"';
+            bottom: 0;
+            right: 20px;
+        }
+        
+        .quote-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 20px;
+            font-style: italic;
+            color: var(--navy);
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .quote-author {
+            margin-top: 15px;
+            font-weight: 700;
+            color: var(--crimson);
+            font-size: 14px;
+        }
+        
+        /* Two Column Layout */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        /* Law Cards */
+        .law-card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--gold);
+        }
+        
+        .law-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 900;
+            margin: 0 auto 15px;
+            box-shadow: 0 4px 15px rgba(26, 26, 46, 0.3);
+        }
+        
+        .law-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+        
+        .law-card p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        
+        .law-example {
+            background: #F8F9FA;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #666;
+            margin-top: 10px;
+        }
+        
+        .law-example strong {
+            color: var(--accent-blue);
+        }
+        
+        /* Experiment Box */
+        .experiment-box {
+            background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 2px solid #42A5F5;
+        }
+        
+        .experiment-box h3 {
+            font-family: 'Playfair Display', serif;
+            color: #1565C0;
+            font-size: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .experiment-box ol, .experiment-box ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .experiment-box li {
+            font-size: 14px;
+            margin-bottom: 8px;
+            color: #1976D2;
+        }
+        
+        .experiment-result {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        
+        .experiment-result strong {
+            color: #1565C0;
+        }
+        
+        /* Challenge Box */
+        .challenge-box {
+            background: linear-gradient(135deg, #FFF3E0 0%, #FFE0B2 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            border: 3px solid #FF9800;
+        }
+        
+        .challenge-box h3 {
+            font-family: 'Playfair Display', serif;
+            color: #E65100;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .challenge-box p {
+            font-size: 14px;
+            color: #5D4037;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        
+        /* Physics Term */
+        .physics-term {
+            background: white;
+            border-left: 4px solid var(--accent-blue);
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .physics-term .term {
+            font-weight: 700;
+            color: var(--accent-blue);
+            font-size: 16px;
+        }
+        
+        .physics-term .definition {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+        }
+        
+        /* FIXED Secret Story Box - No overlapping icon */
+        .secret-box {
+            background: linear-gradient(135deg, #FCE4EC 0%, #F8BBD9 100%);
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin: 20px 0;
+            border: 2px solid #E91E63;
+        }
+        
+        .secret-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .secret-icon {
+            font-size: 24px;
+        }
+        
+        .secret-label {
+            font-weight: 700;
+            color: #C2185B;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .secret-box p {
+            font-size: 15px;
+            color: #6D4C41;
+            line-height: 1.7;
+        }
+        
+        /* FIXED Mind Blown Box - No overlapping icon */
+        .mind-blown {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin: 20px 0;
+            border: 2px solid #4CAF50;
+        }
+        
+        .mind-blown-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .mind-blown-icon {
+            font-size: 24px;
+        }
+        
+        .mind-blown-label {
+            font-weight: 700;
+            color: #2E7D32;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .mind-blown p {
+            font-size: 15px;
+            color: #33691E;
+            line-height: 1.7;
+        }
+        
+        /* Crime Story Special Styling */
+        .crime-scene {
+            background: linear-gradient(135deg, #263238 0%, #37474F 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .crime-scene::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,235,59,0.03) 10px,
+                rgba(255,235,59,0.03) 20px
+            );
+            pointer-events: none;
+        }
+        
+        .crime-scene h3 {
+            font-family: 'Playfair Display', serif;
+            color: #FFEB3B;
+            font-size: 22px;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .crime-scene p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.9);
+            position: relative;
+            z-index: 1;
+            margin-bottom: 12px;
+        }
+        
+        .crime-scene .highlight-text {
+            color: #FFEB3B;
+            font-weight: 700;
+        }
+        
+        .wanted-poster {
+            background: #F5F5DC;
+            border: 4px double #8B4513;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            color: #3E2723;
+            position: relative;
+        }
+        
+        .wanted-poster h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #8B0000;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+        }
+        
+        .wanted-poster p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        /* Coming Next */
+        .coming-next {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .coming-next h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .coming-next p {
+            font-size: 15px;
+            color: rgba(255,255,255,0.9);
+            line-height: 1.7;
+        }
+        
+        /* Contact Footer */
+        .contact-footer {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 30px;
+            border: 2px solid var(--gold);
+            text-align: center;
+        }
+        
+        .contact-footer h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .teacher-intro {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .contact-details {
+            background: var(--gold-light);
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #5D4E37;
+        }
+        
+        .final-banner {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .final-banner h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .final-banner p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ========== PAGE 1: COVER ========== -->
+<div class="page cover-page">
+    <div class="stars">
+        <div class="star" style="top: 15%; left: 10%; animation-delay: 0s;"></div>
+        <div class="star" style="top: 25%; left: 85%; animation-delay: 0.3s;"></div>
+        <div class="star" style="top: 45%; left: 5%; animation-delay: 0.6s;"></div>
+        <div class="star" style="top: 60%; left: 92%; animation-delay: 0.9s;"></div>
+        <div class="star" style="top: 75%; left: 15%; animation-delay: 1.2s;"></div>
+        <div class="star" style="top: 35%; left: 75%; animation-delay: 0.2s;"></div>
+        <div class="star" style="top: 55%; left: 25%; animation-delay: 0.5s;"></div>
+        <div class="star" style="top: 80%; left: 88%; animation-delay: 0.8s;"></div>
+        <div class="star" style="top: 20%; left: 45%; animation-delay: 1.1s;"></div>
+        <div class="star" style="top: 70%; left: 60%; animation-delay: 1.4s;"></div>
+    </div>
+    
+    <div class="cover-masthead">
+        <div class="logo-section">
+            <div class="logo-icon">P</div>
+            <div>
+                <div class="masthead-title">PRAGYAAN</div>
+                <div class="masthead-tagline">Discover the Scientists Behind the Science</div>
+            </div>
+        </div>
+        <div class="issue-badge">ISSUE #1 • JANUARY 2026</div>
+    </div>
+    
+    <div class="cover-hero">
+        <div class="hero-eyebrow">— THE UNTOLD STORIES —</div>
+        <h1 class="hero-title">ISAAC<br>NEWTON</h1>
+        <p class="hero-subtitle">Genius, Detective, and the Man Who Unlocked the Universe</p>
+        
+        <div class="hero-illustration">
+            <svg class="apple-svg" viewBox="0 0 200 200">
+                <!-- Apple -->
+                <ellipse cx="100" cy="120" rx="50" ry="55" fill="#c41e3a"/>
+                <ellipse cx="85" cy="105" rx="15" ry="20" fill="#d44a5a" opacity="0.5"/>
+                <path d="M100 65 Q105 45, 115 55 Q125 65, 120 75" fill="#228B22" stroke="#1a5f1a" stroke-width="2"/>
+                <path d="M100 65 L100 80" stroke="#5D4037" stroke-width="4" stroke-linecap="round"/>
+                
+                <!-- Prism rainbow -->
+                <path d="M40 170 L160 170" stroke="url(#rainbow)" stroke-width="8" stroke-linecap="round"/>
+                <defs>
+                    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#ff0000"/>
+                        <stop offset="17%" style="stop-color:#ff7f00"/>
+                        <stop offset="33%" style="stop-color:#ffff00"/>
+                        <stop offset="50%" style="stop-color:#00ff00"/>
+                        <stop offset="67%" style="stop-color:#0000ff"/>
+                        <stop offset="83%" style="stop-color:#4b0082"/>
+                        <stop offset="100%" style="stop-color:#9400d3"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="hero-hook">
+            <p>
+                <strong>In 1687</strong>, a curious man watched an apple fall and asked "WHY?"<br>
+                That simple question led to <strong>landing humans on the Moon</strong> 282 years later!<br><br>
+                But did you know he was also a <strong>secret detective</strong> who sent criminals to the gallows?
+            </p>
+        </div>
+    </div>
+    
+    <div class="cover-bottom">
+        <div class="toc-mini">
+            <span>🍎 The Miracle Baby</span>
+            <span>🔬 The Plague Years</span>
+            <span>🌈 Breaking Light</span>
+            <span>🕵️ Newton: The Detective</span>
+        </div>
+        <div class="academy-brand">
+            <div class="academy-name">PRAGYAAN ACADEMY</div>
+            <div class="academy-desc">Preparing Future Scientists</div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== PAGE 2: THE MIRACLE BABY ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">2</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">👶</span> The Boy Who Could Fit in a Mug</h2>
+    
+    <div class="story-card">
+        <h3>Christmas Day, 1642 — A Miracle Against All Odds</h3>
+        <p>
+            On a freezing Christmas morning in the tiny village of Woolsthorpe, England, a baby was born so impossibly small that his mother Hannah said <strong>he could fit inside a quart mug</strong> (about 1 liter)! Born three months premature, the tiny Isaac Newton wasn't expected to survive even a single day.
+        </p>
+        <p>
+            Two women were sent to fetch medicine for the sickly infant. They walked so slowly, certain the baby would be dead before they returned. But little Isaac had other plans. Against all odds, he survived — and lived to be <strong>84 years old</strong>, becoming the greatest scientist the world had ever seen!
+        </p>
+    </div>
+    
+    <div class="fun-fact">
+        <div class="fun-fact-header">
+            <span class="fun-fact-icon">✨</span>
+            <span class="fun-fact-label">Cosmic Coincidence!</span>
+        </div>
+        <p>
+            Newton was born in 1642 — the <strong>exact same year</strong> that the legendary scientist Galileo died! It's as if the universe made sure there was always a genius around to unlock its secrets. One torch passed to another across the centuries!
+        </p>
+    </div>
+    
+    <div class="story-card">
+        <h3>The Abandoned Child</h3>
+        <p>
+            Newton's father died three months before he was born. When Isaac was just <strong>three years old</strong>, his mother remarried a wealthy minister named Barnabas Smith and moved to live with her new husband — leaving little Isaac behind with his grandmother.
+        </p>
+        <p>
+            Imagine being three years old and watching your mother leave you behind! Young Isaac was so angry that years later, he confessed in his diary that he had threatened <strong>"to burn the house with my mother and stepfather in it!"</strong> (Don't worry — he never actually did it!)
+        </p>
+    </div>
+    
+    <div class="highlight-box">
+        <h3>⚡ The Bully Who Changed History</h3>
+        <p>
+            At school, Isaac was an average student — often near the bottom of his class! But one day, a school bully kicked him hard in the stomach. Instead of just fighting back with fists, Newton decided to destroy the bully in a different way: <strong>with his brain!</strong>
+        </p>
+        <p>
+            Newton won the physical fight by pushing the bully's face against a church wall. But that wasn't enough. He then studied so ferociously that he rose from the <strong>bottom of the class to the very top</strong>. That bully accidentally created the greatest scientific mind in history!
+        </p>
+    </div>
+    
+    <div class="story-card">
+        <h3>The World's Worst Farmer</h3>
+        <p>
+            At age 14, Newton's mother (now widowed again) pulled him out of school to become a farmer. She thought education was a waste of time! But Isaac was <strong>spectacularly terrible</strong> at farming.
+        </p>
+        <p>
+            While supposed to watch the sheep, he would sit under trees reading mathematics books. He once let pigs escape and destroy a neighbor's crops while he was solving equations! His frustrated uncle finally convinced his mother: <strong>"This boy's mind is meant for greater things!"</strong>
+        </p>
+    </div>
+    
+    <div class="secret-box">
+        <div class="secret-header">
+            <span class="secret-icon">🤫</span>
+            <span class="secret-label">Newton's Secret Inventions as a Child</span>
+        </div>
+        <p>
+            Even as a lonely child, Newton's genius was emerging. He built <strong>working miniature windmills</strong> that actually ground grain, <strong>water clocks</strong> that told time using flowing water, and <strong>lanterns attached to kites</strong> that he flew at night to terrify the villagers who thought they were seeing ghosts or comets!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 3: THE PLAGUE YEARS ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">3</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">🦠</span> The Miracle Years: 1665-1666</h2>
+    
+    <div class="story-card">
+        <h3>When a Deadly Plague Created a Genius</h3>
+        <p>
+            In 1665, when Newton was just <strong>23 years old</strong>, a terrible disease called the Great Plague swept across England, killing tens of thousands. Cambridge University shut down and sent all students home. Newton returned to his mother's farm in Woolsthorpe.
+        </p>
+        <p>
+            Most people would have been bored stuck at home. But Newton? These 18 months became the <strong>most productive period in scientific history</strong>. Free from professors and schedules, Newton's mind exploded with discoveries that still rule our understanding of the universe today!
+        </p>
+    </div>
+    
+    <div class="timeline">
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1665</div>
+            <div class="timeline-content">
+                <h4>⚡ The Laws of Motion</h4>
+                <p>Newton figured out exactly how and why everything moves — from a cricket ball to a rocket ship. These three laws explain ALL motion in the universe!</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1666</div>
+            <div class="timeline-content">
+                <h4>🍎 Universal Gravitation</h4>
+                <p>The famous apple moment! Newton realized the SAME force pulling apples down also keeps the Moon orbiting Earth. One force governing the entire cosmos!</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1666</div>
+            <div class="timeline-content">
+                <h4>🌈 Light & Colors</h4>
+                <p>Using a prism, Newton proved white light contains ALL colors (VIBGYOR). Before this, people thought prisms magically created colors!</p>
+            </div>
+        </div>
+        
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1666</div>
+            <div class="timeline-content">
+                <h4>📐 Calculus</h4>
+                <p>Newton invented an entirely NEW type of mathematics just to solve his physics problems! You'll learn this powerful tool in Class 11 & 12!</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="mind-blown">
+        <div class="mind-blown-header">
+            <span class="mind-blown-icon">🤯</span>
+            <span class="mind-blown-label">Mind-Blowing Fact</span>
+        </div>
+        <p>
+            Newton made <strong>FOUR revolutionary discoveries in just 18 months</strong>, between ages 23-24! Most scientists are lucky to make ONE major discovery in their entire lifetime. Newton did four before turning 25, during a pandemic, stuck at home!
+        </p>
+    </div>
+    
+    <div class="highlight-box">
+        <h3>🍎 The REAL Apple Story — What Actually Happened</h3>
+        <p>
+            YES, the apple story is true! But NO, it didn't hit him on the head (that's a myth). Here's what really happened:
+        </p>
+        <p>
+            One afternoon in 1666, 23-year-old Newton was sitting in his mother's garden, drinking tea and thinking. He saw an apple fall from a tree. Now, millions of people had seen apples fall. But Newton asked something no one else had asked:
+        </p>
+        <p style="text-align: center; font-size: 20px; color: var(--gold); margin: 15px 0;">
+            "Why does the apple fall DOWN? Why not sideways? Why not upward?"
+        </p>
+        <p>
+            Then came the stroke of genius: <strong>"Does the same force reach all the way to the Moon?"</strong> The answer — YES — gave us the law of universal gravitation!
+        </p>
+    </div>
+    
+    <div class="fun-fact">
+        <div class="fun-fact-header">
+            <span class="fun-fact-icon">🌳</span>
+            <span class="fun-fact-label">The Apple Tree Still Exists!</span>
+        </div>
+        <p>
+            The actual apple tree from Newton's garden is <strong>still alive today</strong> at Woolsthorpe Manor, over 350 years later! In 2010, NASA even flew a piece of it to the International Space Station. Newton's tree has literally been to space!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 4: LIGHT & THE PRISM ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">4</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">🌈</span> Newton's Rainbow: The Prism Experiment</h2>
+    
+    <div class="story-card">
+        <h3>The Experiment That Changed How We See the World</h3>
+        <p>
+            Before Newton, everyone believed that white light was "pure" and that colors were created when light got "corrupted" by passing through objects. Prisms were sold as toys at fairs because people thought they magically created rainbows!
+        </p>
+        <p>
+            Newton, being Newton, didn't just accept this. He asked: <strong>"What if everyone is wrong?"</strong>
+        </p>
+    </div>
+    
+    <!-- NEW: Proper Two-Prism SVG Diagram -->
+    <div style="background: white; border-radius: 12px; padding: 25px; margin: 20px 0; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+        <h3 style="font-family: 'Playfair Display', serif; color: var(--navy); margin-bottom: 20px; text-align: center;">Newton's Two-Prism Experiment: The Proof!</h3>
+        
+        <svg viewBox="0 0 600 200" style="width: 100%; height: auto;">
+            <!-- Background -->
+            <rect x="0" y="0" width="600" height="200" fill="#1a1a2e"/>
+            
+            <!-- Sun/Light source -->
+            <circle cx="30" cy="100" r="20" fill="#FFD700"/>
+            <text x="30" y="145" fill="white" font-size="10" text-anchor="middle">Sunlight</text>
+            
+            <!-- White light beam to first prism -->
+            <line x1="50" y1="100" x2="130" y2="100" stroke="white" stroke-width="4"/>
+            
+            <!-- First Prism -->
+            <polygon points="130,60 180,140 130,140" fill="rgba(200,220,255,0.6)" stroke="white" stroke-width="2"/>
+            <text x="145" y="175" fill="white" font-size="10" text-anchor="middle">Prism 1</text>
+            <text x="145" y="188" fill="#aaa" font-size="8" text-anchor="middle">(Disperses)</text>
+            
+            <!-- Rainbow dispersion -->
+            <line x1="180" y1="85" x2="380" y2="50" stroke="#FF0000" stroke-width="3"/>
+            <line x1="180" y1="95" x2="380" y2="70" stroke="#FF7F00" stroke-width="3"/>
+            <line x1="180" y1="105" x2="380" y2="90" stroke="#FFFF00" stroke-width="3"/>
+            <line x1="180" y1="110" x2="380" y2="110" stroke="#00FF00" stroke-width="3"/>
+            <line x1="180" y1="115" x2="380" y2="130" stroke="#0000FF" stroke-width="3"/>
+            <line x1="180" y1="125" x2="380" y2="150" stroke="#4B0082" stroke-width="3"/>
+            <line x1="180" y1="135" x2="380" y2="170" stroke="#9400D3" stroke-width="3"/>
+            
+            <!-- Color labels -->
+            <text x="280" y="45" fill="#FF0000" font-size="9">Red</text>
+            <text x="280" y="175" fill="#9400D3" font-size="9">Violet</text>
+            
+            <!-- Second Prism (inverted) -->
+            <polygon points="420,60 420,140 470,140" fill="rgba(200,220,255,0.6)" stroke="white" stroke-width="2"/>
+            <text x="445" y="175" fill="white" font-size="10" text-anchor="middle">Prism 2</text>
+            <text x="445" y="188" fill="#aaa" font-size="8" text-anchor="middle">(Recombines)</text>
+            
+            <!-- Recombined colors converging -->
+            <line x1="380" y1="50" x2="420" y2="85" stroke="#FF0000" stroke-width="3"/>
+            <line x1="380" y1="70" x2="420" y2="95" stroke="#FF7F00" stroke-width="3"/>
+            <line x1="380" y1="90" x2="420" y2="105" stroke="#FFFF00" stroke-width="3"/>
+            <line x1="380" y1="110" x2="420" y2="110" stroke="#00FF00" stroke-width="3"/>
+            <line x1="380" y1="130" x2="420" y2="115" stroke="#0000FF" stroke-width="3"/>
+            <line x1="380" y1="150" x2="420" y2="125" stroke="#4B0082" stroke-width="3"/>
+            <line x1="380" y1="170" x2="420" y2="135" stroke="#9400D3" stroke-width="3"/>
+            
+            <!-- White light beam after second prism -->
+            <line x1="470" y1="100" x2="550" y2="100" stroke="white" stroke-width="4"/>
+            
+            <!-- Screen -->
+            <rect x="550" y="70" width="10" height="60" fill="#FFF8DC" stroke="#333"/>
+            <text x="565" y="105" fill="white" font-size="10" text-anchor="start">White</text>
+            <text x="565" y="118" fill="white" font-size="10" text-anchor="start">Light!</text>
+        </svg>
+        
+        <p style="text-align: center; margin-top: 15px; font-size: 14px; color: #666; line-height: 1.6;">
+            <strong>First prism:</strong> Splits white light into 7 colors (VIBGYOR)<br>
+            <strong>Second prism (inverted):</strong> Recombines all colors back into white light!<br>
+            <em>This proved white light is a MIXTURE of colors, not "pure" light!</em>
+        </p>
+    </div>
+    
+    <div class="experiment-box">
+        <h3>🔬 How Newton Proved Everyone Wrong</h3>
+        <ol>
+            <li><strong>Step 1: The Dark Room</strong> — Newton closed all curtains and made a tiny hole to let only one beam of sunlight enter.</li>
+            <li><strong>Step 2: The First Prism</strong> — He placed a glass prism in the light beam. It spread into a beautiful rainbow!</li>
+            <li><strong>Step 3: The Genius Move</strong> — He placed a SECOND prism upside-down. The rainbow colors combined back into WHITE light!</li>
+        </ol>
+        <div class="experiment-result">
+            <strong>Newton's Conclusion:</strong> White light isn't pure — it's a MIXTURE of all colors! The prism doesn't create colors; it SEPARATES colors that were already there!
+        </div>
+    </div>
+    
+    <div class="two-col">
+        <div class="physics-term">
+            <div class="term">Dispersion</div>
+            <div class="definition">The splitting of white light into its seven component colors when passing through a prism or water droplets.</div>
+        </div>
+        
+        <div class="physics-term">
+            <div class="term">Spectrum</div>
+            <div class="definition">The band of colors (VIBGYOR) produced when white light is dispersed. "Spectrum" means "image" in Latin!</div>
+        </div>
+    </div>
+    
+    <div class="highlight-box">
+        <h3>🔭 The Telescope Revolution</h3>
+        <p>
+            Newton's light experiments led to another breakthrough. The telescopes of his time used glass lenses that created annoying colored halos around everything (chromatic aberration). 
+        </p>
+        <p>
+            Newton's solution? <strong>Build a telescope using MIRRORS instead of lenses!</strong> In 1668, he built the first practical reflecting telescope. It was only 6 inches long but could see the moons of Jupiter! Today, ALL major telescopes — including the Hubble Space Telescope — use Newton's mirror design!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 5: THE THREE LAWS ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">5</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">⚡</span> Newton's Three Laws of Motion</h2>
+    
+    <p style="font-size: 16px; margin-bottom: 25px; color: #555; text-align: center; font-style: italic;">
+        These three simple laws explain how EVERYTHING in the universe moves — from tiny atoms to massive galaxies!
+    </p>
+    
+    <div class="law-card" style="margin-bottom: 25px;">
+        <div class="law-number">1</div>
+        <h4>The Law of Inertia</h4>
+        <p><strong>Simple version:</strong> Things don't like to change what they're doing!</p>
+        <p>An object at rest stays at rest. An object moving keeps moving at the same speed and direction — UNLESS a force makes it change.</p>
+        <div class="law-example">
+            <strong>🚌 Real Life:</strong> When a bus suddenly brakes, you jerk forward because your body wants to keep moving! When you're sitting still, you don't suddenly start sliding for no reason.
+        </div>
+    </div>
+    
+    <div class="two-col">
+        <div class="law-card">
+            <div class="law-number">2</div>
+            <h4>Force = Mass × Acceleration</h4>
+            <p><strong>Simple version:</strong> Heavier things need more push to move!</p>
+            <p>The bigger the force, the faster something accelerates. The heavier the object, the more force you need.</p>
+            <div class="law-example">
+                <strong>🛒 Real Life:</strong> Easy to push an empty shopping cart, hard to push a full one. Same push, different mass!
+            </div>
+        </div>
+        
+        <div class="law-card">
+            <div class="law-number">3</div>
+            <h4>Action & Reaction</h4>
+            <p><strong>Simple version:</strong> For every push, there's an equal push back!</p>
+            <p>When you push on something, it pushes back on you with equal force in the opposite direction.</p>
+            <div class="law-example">
+                <strong>🎈 Real Life:</strong> Air rushes OUT of a balloon (action), balloon flies forward (reaction). This is how rockets work!
+            </div>
+        </div>
+    </div>
+    
+    <div class="highlight-box" style="margin-top: 25px;">
+        <h3>🚀 From Apples to the Moon Landing</h3>
+        <p>
+            In 1969, when NASA calculated how to land astronauts Neil Armstrong and Buzz Aldrin on the Moon, they used <strong>the exact same equations</strong> Newton wrote 282 years earlier!
+        </p>
+        <p>
+            Every rocket launch, every satellite orbit, every Mars rover — they ALL work because of a curious man who watched an apple fall in 1666. Newton's laws haven't needed a single correction in over 300 years!
+        </p>
+    </div>
+    
+    <div class="quote-box">
+        <p class="quote-text">
+            "If I have seen further, it is by standing on the shoulders of giants."
+        </p>
+        <p class="quote-author">— Isaac Newton</p>
+    </div>
+    
+    <div class="fun-fact">
+        <div class="fun-fact-header">
+            <span class="fun-fact-icon">🛰️</span>
+            <span class="fun-fact-label">Newton's Giant Cannon Thought Experiment</span>
+        </div>
+        <p>
+            To explain how satellites work, Newton imagined a cannon on top of a mountain so tall it reached into space. If you fire a cannonball slowly, it falls back to Earth. Fire it faster, it goes farther before falling. But fire it at <strong>exactly the right speed</strong> (about 28,000 km/h), and it keeps falling around the Earth forever — that's an orbit! This is how the ISS stays in space!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 6: NEWTON THE DETECTIVE - ENHANCED ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">6</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">🕵️</span> Newton: London's Most Dangerous Detective</h2>
+    
+    <div class="crime-scene">
+        <h3>🚨 LONDON, 1696: A City in Crisis</h3>
+        <p>
+            Imagine walking into a market. You pay for bread with a silver coin. But the shopkeeper bites it, frowns, and throws it back at you — <span class="highlight-text">"FAKE!"</span>
+        </p>
+        <p>
+            This was everyday life in 1690s London. <span class="highlight-text">One out of every FIVE coins was counterfeit!</span> The economy was collapsing. Trust in money was disappearing. Someone needed to stop the criminal masterminds flooding England with fake coins.
+        </p>
+        <p>
+            That someone? A 53-year-old professor who had never caught a criminal in his life: <span class="highlight-text">Isaac Newton.</span>
+        </p>
+    </div>
+    
+    <div class="story-card">
+        <h3>🎭 The Professor Goes Undercover</h3>
+        <p>
+            When Newton became Warden of the Royal Mint, everyone expected him to just sit in an office counting coins. They didn't know Newton.
+        </p>
+        <p>
+            He threw himself into the criminal underworld like a shark into water. He <strong>disguised himself</strong> and walked into London's most dangerous taverns — places where a single wrong word could get your throat slit. He recruited <strong>spies and informants</strong> from the lowest depths of society. He personally conducted <strong>over 100 interrogations</strong> in the rat-infested dungeons of Newgate Prison.
+        </p>
+        <p>
+            The man who discovered gravity was now hunting criminals through dark alleys!
+        </p>
+    </div>
+    
+    <div class="wanted-poster">
+        <h4>⚠️ WANTED ⚠️</h4>
+        <p><strong style="font-size: 20px;">WILLIAM CHALONER</strong></p>
+        <p>Master Counterfeiter • Con Artist • Newton's Greatest Enemy</p>
+        <p style="margin-top: 10px; font-style: italic;">
+            "The most cunning criminal in all of England"<br>
+            — So bold, he tried to take over the Royal Mint itself!
+        </p>
+    </div>
+    
+    <div class="crime-scene">
+        <h3>🎯 The Ultimate Villain: William Chaloner</h3>
+        <p>
+            Chaloner wasn't just any counterfeiter. He was a <span class="highlight-text">criminal mastermind</span> who had clawed his way up from selling fake medicines on street corners to running the largest counterfeiting operation in England.
+        </p>
+        <p>
+            But here's what made him truly dangerous: Chaloner had a <span class="highlight-text">diabolical plan</span>. He went to PARLIAMENT — the government itself — and said: <em>"The Royal Mint is corrupt! Only I can fix it! Let me inside to inspect their coin-making machines!"</em>
+        </p>
+        <p>
+            It was like a bank robber asking to inspect the vault "for security reasons." If Chaloner got inside, he'd have access to everything he needed to forge perfect coins. <span class="highlight-text">He nearly succeeded.</span>
+        </p>
+    </div>
+    
+    <div class="highlight-box">
+        <h3>⚔️ Newton vs. Chaloner: The Final Showdown</h3>
+        <p>
+            Newton saw through Chaloner's scheme immediately. But catching him was another matter — Chaloner had powerful friends, clever lawyers, and witnesses who conveniently "forgot" everything.
+        </p>
+        <p>
+            For <strong>TWO YEARS</strong>, Newton built his case with scientific precision. He tracked every fake coin. He interrogated every accomplice. He traced Chaloner's entire criminal network. When Chaloner was finally arrested, Newton had assembled <strong>8 witnesses</strong> with airtight testimony.
+        </p>
+        <p>
+            From his prison cell, Chaloner wrote desperate letters: <em>"Oh dear Sir, nobody can save me but you. I shall be murdered unless you save me!"</em>
+        </p>
+        <p style="margin-top: 15px; text-align: center; color: var(--gold); font-size: 18px;">
+            <strong>Newton never replied.</strong>
+        </p>
+    </div>
+    
+    <div class="mind-blown">
+        <div class="mind-blown-header">
+            <span class="mind-blown-icon">⚖️</span>
+            <span class="mind-blown-label">Justice Served</span>
+        </div>
+        <p>
+            On <strong>March 22, 1699</strong>, William Chaloner was executed for high treason. Newton had won. In total, Newton personally gathered evidence to prosecute <strong>28 counterfeiters</strong>. The man who unlocked the secrets of the universe also cleaned up London's criminal underworld!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 7: STRANGE NEWTON & RIVALRIES ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">7</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">🤔</span> The Strange Side of Newton</h2>
+    
+    <div class="story-card">
+        <h3>The Greatest Feud in Science History</h3>
+        <p>
+            Newton invented calculus around 1665-1666 but kept it SECRET for decades! Meanwhile, German mathematician <strong>Gottfried Leibniz</strong> independently invented calculus and published it first in 1684.
+        </p>
+        <p>
+            When Newton finally published his work, a massive fight erupted: <strong>Who invented calculus first?</strong> Both sides accused the other of stealing! The fight lasted decades and got so nasty that British mathematics fell behind Europe for over a century because British scientists refused to use Leibniz's superior notation!
+        </p>
+    </div>
+    
+    <div class="highlight-box">
+        <h3>⚖️ Newton's Revenge: He Was the Judge!</h3>
+        <p>
+            When Leibniz asked the Royal Society of London to investigate who invented calculus first, there was one problem: <strong>Newton was the President of the Royal Society!</strong>
+        </p>
+        <p>
+            Surprise, surprise — the investigation found that Newton invented calculus first. Newton even secretly wrote most of the final report himself! Today, we know both men invented calculus independently, and we use Leibniz's notation (like dy/dx) because it's cleaner!
+        </p>
+    </div>
+    
+    <div class="secret-box">
+        <div class="secret-header">
+            <span class="secret-icon">🔮</span>
+            <span class="secret-label">Newton's Secret Obsessions</span>
+        </div>
+        <p>
+            Newton spent MORE time on alchemy (trying to turn lead into gold) and biblical prophecy than on physics! He wrote <strong>over 1 million words</strong> trying to decode hidden messages in the Bible. He even calculated that the world would end no earlier than <strong>2060 AD</strong>. Time will tell if he was right!
+        </p>
+    </div>
+    
+    <div class="fun-fact">
+        <div class="fun-fact-header">
+            <span class="fun-fact-icon">💰</span>
+            <span class="fun-fact-label">Newton Lost a Fortune!</span>
+        </div>
+        <p>
+            Despite being a genius, Newton made a terrible investment decision. He lost <strong>£20,000</strong> (equivalent to about ₹35 crore today!) in the South Sea Company stock market crash of 1720. He was so embarrassed that he banned anyone from even mentioning "South Sea" in his presence!
+        </p>
+    </div>
+    
+    <div class="two-col">
+        <div class="story-card" style="margin: 0;">
+            <h3>🎭 Newton's Quirks</h3>
+            <p>
+                Newton was so focused he often <strong>forgot to eat</strong>. He rarely laughed — recorded to have laughed only <strong>twice in his entire life</strong>! Once when someone asked what use mathematics was, he found it so absurd he burst out laughing.
+            </p>
+        </div>
+        
+        <div class="mind-blown" style="margin: 0;">
+            <div class="mind-blown-header">
+                <span class="mind-blown-icon">☠️</span>
+                <span class="mind-blown-label">His Hair Was Poisonous!</span>
+            </div>
+            <p>
+                When scientists analyzed Newton's hair centuries after his death, they found it contained <strong>40 times more mercury</strong> than normal! All those alchemy experiments had slowly poisoned him.
+            </p>
+        </div>
+    </div>
+    
+    <div class="quote-box" style="margin-top: 25px;">
+        <p class="quote-text">
+            "I seem to have been only like a boy playing on the seashore, diverting myself in now and then finding a smoother pebble or a prettier shell, whilst the great ocean of truth lay all undiscovered before me."
+        </p>
+        <p class="quote-author">— Isaac Newton, reflecting on his life's work</p>
+    </div>
+    
+    <div class="fun-fact">
+        <div class="fun-fact-header">
+            <span class="fun-fact-icon">🪙</span>
+            <span class="fun-fact-label">Newton's Lasting Impact on Your Coins!</span>
+        </div>
+        <p>
+            Newton invented the <strong>milled edges</strong> on coins — those little ridges you see on the sides of coins today! These made it impossible for criminals to secretly shave off precious metal from coins. This innovation spread worldwide and is still used on coins everywhere, including Indian rupee coins!
+        </p>
+    </div>
+</div>
+
+<!-- ========== PAGE 8: EXPERIMENTS & ACTIVITIES ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">8</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">🧪</span> Try These Newton Experiments at Home!</h2>
+    
+    <div class="challenge-box">
+        <h3>🍎 Challenge #1: The Falling Objects Mystery</h3>
+        <p><strong>What You Need:</strong> A heavy book and a flat piece of paper</p>
+        <p><strong>The Experiment:</strong></p>
+        <ol style="margin-left: 20px; margin-top: 10px; color: #5D4037;">
+            <li style="margin-bottom: 8px;">Hold the book and flat paper at the same height</li>
+            <li style="margin-bottom: 8px;">Drop them at the exact same time — the book falls faster!</li>
+            <li style="margin-bottom: 8px;">Now crumple the paper into a tight ball</li>
+            <li style="margin-bottom: 8px;">Drop both again — now they hit the ground together!</li>
+        </ol>
+        <div class="experiment-result">
+            <strong>🤔 Think About It:</strong> Galileo and Newton proved that ALL objects fall at the same rate — it's air resistance that makes the difference! On the Moon (no air), astronauts dropped a feather and hammer — they hit the ground together!
+        </div>
+    </div>
+    
+    <div class="challenge-box">
+        <h3>🌈 Challenge #2: Make Your Own Rainbow</h3>
+        <p><strong>What You Need:</strong> A glass of water, white paper, bright sunlight</p>
+        <p><strong>The Experiment:</strong></p>
+        <ol style="margin-left: 20px; margin-top: 10px; color: #5D4037;">
+            <li style="margin-bottom: 8px;">Fill a glass with water</li>
+            <li style="margin-bottom: 8px;">Place it on white paper near a sunny window</li>
+            <li style="margin-bottom: 8px;">Adjust the angle until you see rainbow colors on the paper!</li>
+        </ol>
+        <div class="experiment-result">
+            <strong>🌈 What's Happening:</strong> The water acts like Newton's prism, splitting white sunlight into its seven component colors — exactly what Newton discovered in 1666!
+        </div>
+    </div>
+    
+    <div class="challenge-box">
+        <h3>🚀 Challenge #3: Newton's Third Law Rocket</h3>
+        <p><strong>What You Need:</strong> A balloon, a straw, string, tape</p>
+        <p><strong>The Experiment:</strong></p>
+        <ol style="margin-left: 20px; margin-top: 10px; color: #5D4037;">
+            <li style="margin-bottom: 8px;">Thread string through a straw and tie it across a room</li>
+            <li style="margin-bottom: 8px;">Blow up a balloon (don't tie it!)</li>
+            <li style="margin-bottom: 8px;">Tape the balloon to the straw and let go!</li>
+        </ol>
+        <div class="experiment-result">
+            <strong>🚀 Newton's Explanation:</strong> Air rushes OUT (action), balloon goes forward (reaction). This is EXACTLY how rockets work in space — no air needed to push against!
+        </div>
+    </div>
+    
+    <h2 class="section-title" style="margin-top: 30px;"><span class="emoji">💭</span> Brain Teasers</h2>
+    
+    <div class="story-card">
+        <h3>Questions Newton Might Have Asked You...</h3>
+        <ul style="margin-left: 20px;">
+            <li style="margin-bottom: 15px;">
+                <strong>Q:</strong> If Newton hadn't discovered gravity, would apples still fall down?<br>
+                <em style="color: #666; font-size: 14px;">Think: What's the difference between discovery and invention?</em>
+            </li>
+            <li style="margin-bottom: 15px;">
+                <strong>Q:</strong> Why do you feel heavier when an elevator goes up and lighter when it goes down?<br>
+                <em style="color: #666; font-size: 14px;">Hint: Think about Newton's Second Law (F = ma)!</em>
+            </li>
+            <li style="margin-bottom: 15px;">
+                <strong>Q:</strong> If you're floating in space far from any planet, would you weigh anything?<br>
+                <em style="color: #666; font-size: 14px;">Think: What actually creates weight?</em>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<!-- ========== PAGE 9: CLOSING & COMING NEXT ========== -->
+<div class="page content-page">
+    <div class="page-header">
+        <div class="page-header-left">
+            <div class="header-logo">P</div>
+            <span class="header-title">PRAGYAAN NEWSLETTER</span>
+        </div>
+        <div class="page-number">9</div>
+    </div>
+    
+    <h2 class="section-title"><span class="emoji">📚</span> Newton's Legacy: Why He Still Matters</h2>
+    
+    <div class="two-col">
+        <div style="background: #E8F5E9; padding: 20px; border-radius: 12px;">
+            <h4 style="color: #2E7D32; margin-bottom: 12px; font-family: 'Playfair Display', serif;">🚀 In Space Exploration</h4>
+            <ul style="margin-left: 20px; font-size: 14px; color: #33691E;">
+                <li style="margin-bottom: 8px;">Calculating rocket trajectories</li>
+                <li style="margin-bottom: 8px;">Keeping satellites in orbit</li>
+                <li style="margin-bottom: 8px;">Landing rovers on Mars</li>
+                <li style="margin-bottom: 8px;">Planning Moon & Mars missions</li>
+            </ul>
+        </div>
+        
+        <div style="background: #E3F2FD; padding: 20px; border-radius: 12px;">
+            <h4 style="color: #1565C0; margin-bottom: 12px; font-family: 'Playfair Display', serif;">🏗️ In Engineering</h4>
+            <ul style="margin-left: 20px; font-size: 14px; color: #0D47A1;">
+                <li style="margin-bottom: 8px;">Designing safe bridges</li>
+                <li style="margin-bottom: 8px;">Building skyscrapers</li>
+                <li style="margin-bottom: 8px;">Creating faster cars</li>
+                <li style="margin-bottom: 8px;">Engineering roller coasters</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="two-col" style="margin-top: 15px;">
+        <div style="background: #FFF3E0; padding: 20px; border-radius: 12px;">
+            <h4 style="color: #E65100; margin-bottom: 12px; font-family: 'Playfair Display', serif;">🎨 In Everyday Life</h4>
+            <ul style="margin-left: 20px; font-size: 14px; color: #BF360C;">
+                <li style="margin-bottom: 8px;">Camera and phone lenses</li>
+                <li style="margin-bottom: 8px;">Eyeglasses & contacts</li>
+                <li style="margin-bottom: 8px;">Understanding rainbows</li>
+                <li style="margin-bottom: 8px;">Fiber optic internet</li>
+            </ul>
+        </div>
+        
+        <div style="background: #FCE4EC; padding: 20px; border-radius: 12px;">
+            <h4 style="color: #C2185B; margin-bottom: 12px; font-family: 'Playfair Display', serif;">⚽ In Sports</h4>
+            <ul style="margin-left: 20px; font-size: 14px; color: #880E4F;">
+                <li style="margin-bottom: 8px;">Ball trajectory analysis</li>
+                <li style="margin-bottom: 8px;">Athletic performance</li>
+                <li style="margin-bottom: 8px;">Understanding spin</li>
+                <li style="margin-bottom: 8px;">Equipment design</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="coming-next">
+        <h3>📅 Coming in February 2026</h3>
+        <p>
+            <strong style="color: var(--gold);">JOHANNES KEPLER</strong> — The man who discovered how planets REALLY move!<br><br>
+            Kepler's three laws of planetary motion helped Newton figure out gravity. Plus, we'll explore his amazing journey from a sickly child with poor eyesight to the astronomer who mapped the heavens!
+        </p>
+    </div>
+    
+    <div class="contact-footer">
+        <h3>📚 About This Newsletter</h3>
+        <p class="teacher-intro">
+            This newsletter is brought to you by <strong style="color: var(--navy);">PRAGYAAN ACADEMY</strong>, where we believe in <strong>inspiring curiosity before teaching concepts</strong>. Our goal is to make you familiar with scientists and their stories, so when you study their laws in Class 11 & 12, you'll already feel connected to them!
+        </p>
+        <div style="background: white; padding: 15px; border-radius: 8px; border-left: 4px solid var(--gold); margin-bottom: 15px; text-align: left;">
+            <p style="font-size: 14px; color: #555; line-height: 1.6;">
+                <strong style="color: var(--navy);">From the Teacher's Desk:</strong><br>
+                "I'm <strong>Meet Agja</strong>, Physics Teacher at Pragyaan Academy. Over the years, I've guided more than 12,000 students in their NEET and JEE journey. Students who understand the 'why' behind concepts always outperform those who just memorize formulas. That's why we created this newsletter!"
+            </p>
+        </div>
+        <div class="contact-details">
+            <strong>📍 Pragyaan Academy</strong><br>
+            109, Satva Complex, Near Thaltej Gam Metro Station, Ahmedabad - 380059<br>
+            📞 8141549655
+        </div>
+    </div>
+    
+    <div class="final-banner">
+        <h3>Thank You for Reading!</h3>
+        <p>PRAGYAAN ACADEMY • Inspiring Future Scientists Since Day One</p>
+        <p style="margin-top: 10px; font-size: 12px; opacity: 0.8;">
+            Have questions about Newton or science? Talk to your physics teacher!
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
